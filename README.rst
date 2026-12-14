@@ -13,7 +13,7 @@ Possible variants
     :header: Dockerfile,Description,Size,Version
     :widths: 10, 70, 10, 10
 
-    Dockerfile.scratch-minimal,Minimal Python image with almost no libraries from scratch,2.694 MB,3.14.11
+    Dockerfile.scratch-minimal,Minimal Python image with almost no libraries from scratch,2.695 MB,3.14.11
     Dockerfile.scratch-full,Smallest Python image with default libraries from scratch,10.8 MB,3.14.11
     Dockerfile.haizaar-minimal,Stripped official Python image (`haizaar/python-minimal`_),14.79 MB,3.15.3
     Dockerfile.python-alpine,Python Alpine-based Official,19.96 MB,3.15.3
