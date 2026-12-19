@@ -18,9 +18,9 @@ Possible variants
     Dockerfile.haizaar-minimal,Stripped official Python image (`haizaar/python-minimal`_),14.8 MB,3.15.3
     Dockerfile.python-alpine,Python Alpine-based Official,19.96 MB,3.15.3
     Dockerfile.alpine,Alpine-based,20.4 MB,3.14.11
-    Dockerfile.python-slim,Minimal packages needed to run python,53.75 MB,3.15.3
+    Dockerfile.python-slim,Minimal packages needed to run python,44.55 MB,3.15.3
     Dockerfile.ubuntu,Ubuntu-based,57 MB,3.14.4
-    Dockerfile.python,Python Debian-based Official with a lot of packages,425.1 MB,3.15.3
+    Dockerfile.python,Python Debian-based Official with a lot of packages,419.9 MB,3.15.3
 
 Requirements
 ------------
